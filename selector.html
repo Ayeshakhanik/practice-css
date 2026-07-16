@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Selector types</title>
+    <style>
+         *{
+            border: 2px  solid palevioletred;
+            color: black;
+            background-color: antiquewhite;
+            font-family: 'Times New Roman', Times, serif;
+            border-radius: 30px;
+        } 
+          h1,h2,h3{
+
+             border: 2px  solid rgb(196, 122, 122);
+            color: black;
+            background-color: antiquewhite;
+            font-family: 'Times New Roman', Times, serif;
+            border-radius: 30px;
+        }  
+        
+         
+           .selector{
+            border: 2px solid rgb(198, 11, 101);
+            color: black;
+            background-color: rgb(235, 199, 205);
+            font-family: 'Times New Roman', Times, serif;
+            border-radius: 30px; */
+           } 
+             #type{
+             border: 2px solid rgb(30, 120, 165);
+            color: black;
+            background-color: rgb(136, 214, 233);
+            font-family: 'Times New Roman', Times, serif;
+            border-radius: 30px;
+         }    
+               div>p{
+              border: 2px solid rgb(214, 20, 20);
+            color: black;
+            background-color: rgb(234, 163, 163);
+            font-family: 'Times New Roman', Times, serif;
+            border-radius: 15px; 
+              
+              }   
+               div p{
+             border: 2px solid rgb(13, 231, 97);
+            color: black;
+            background-color: rgb(18, 203, 138);
+            font-family: 'Times New Roman', Times, serif;
+            border-radius: 15px; 
+            }   
+             h2 + p {
+    border: 2px solid rgb(255, 0, 119);
+    color: black;
+    background-color: rgb(203, 18, 92);
+    font-family: 'Times New Roman', Times, serif;
+    border-radius: 15px;
+}  
+ h1~p{
+  border: 2px solid rgb(13, 231, 46);
+    color: black;
+    background-color: rgb(173, 240, 165);
+    font-family: 'Times New Roman', Times, serif;
+    border-radius: 15px;
+} 
+ 
+    </style>
+</head>
+<body>
+    
+        <h1>Universal Selector</h1>
+        <p> Applies to all element in the Document</p> <br>
+        <p> Denoted by "*"</p>  
+      <h1>Type Selector</h1>
+     <h2>Matches element names</h2> 
+     <h3> Like h1,h2,h3</h3> 
+        <h1 class="selector">Class Selector</h1>
+      <p class="selector">Class selector is used to style one or more html element that have the same class name. </p> <br>
+     <p class="selector"> Class selector can be used many times.</p> <br>
+     <p class="selector"> It is denoted by "." dot</p>  
+     <h1 id="type">ID selector</h1>
+     <p id="type">An ID selector is used to apply CSS to only one specific element on a web page</p> <br>
+     <p id="type"> Each ID should be unique and used only once on a page.</p> <br>
+
+     <p id="type"> It is denoted by "#"</p>   
+      <div>
+     <p> <b>The Child Selector :</b><br> 1.The Child Selector (>) is used to select only the direct child elements of a specified parent element. <br> 2. It does not select grandchildren or other nested elements
+      . <br> 3.  A Child Selector is used to select only the direct child of a parent element.  <br> 4. The first is selected because it is a direct child of .parent. <br>
+     5.  Selects only direct children. <br>
+ 6. Uses the greater-than symbol (>). <br>
+7. Does not select nested (grandchild) elements. <br>
+8. More specific than the descendant selector (space).
+     </p> <br> 
+     
+     </div> 
+     <div>
+<h1>Descendant Selector</h1>
+<p>The Descendant Selector is used to select all matching elements that are inside a specified parent element, regardless of how deeply they are nested. Unlike the child selector (>), it selects children, grandchildren, and all other descendants.</p> <br>
+<p> 1. Selects all descendant elements inside a parent. <br>
+2. Uses a space ( ) between the parent and descendant selectors. <br>
+3. Selects children, grandchildren, and deeper nested elements. <br>
+4. Less specific than the Child Selector (>). <br>
+5. Useful when you want to apply the same style to all matching elements within a container.</p>
+    </div> 
+     <div> 
+   <h1>Adjacent Sibling Selector</h1>
+  <p>The Adjacent Sibling Selector (+) is used to select the first element that comes immediately after another element, provided both elements share the same parent.
+
+It only selects the immediate next sibling and ignores all other sibling elements.</p>
+<h2>Key Points</h2>
+<p>1. Selects only the first sibling immediately after another element. <br>
+2. Uses the plus sign (+). <br>
+3. Both elements must have the same parent. <br>
+4. If another element appears between them, the selector will not work. <br>
+5. It selects only one immediate sibling, not all following siblings.</p> 
+ </div> 
+<h1>General Sibling Selector</h1>
+<p> The General Sibling Selector (~) is used to select all sibling elements that come after a specified element, provided they share the same parent.
+
+Unlike the Adjacent Sibling Selector (+), which selects only the immediate next sibling, the General Sibling Selector (~) selects every matching sibling that appears after the specified element.</p>
+<h2> Key Points</h2>
+<p>1. Selects all matching sibling elements that come after a specified element.
+2. Uses the tilde (~) symbol. <br>
+3. Both elements must have the same parent. <br>
+4. It does not require the elements to be immediately next to each other. <br>
+5. It only selects elements that appear after the specified element, not before it.</p>  
+</body>
+</html>
